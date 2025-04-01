@@ -1,13 +1,6 @@
 # Hybrid Infrastructure Project
 
 Our project aims to implement a hybrid infrastructure that combines Azure and Amazon AWS services, integrating various essential components to optimize the operation of our network and organizational resources. This hybrid solution will allow us to leverage the best of both environments, merging the flexibility and scalability of the cloud with the stability of on-premises infrastructure.
-<table>
-  <tr><td>Network</td><td>Cloud</td></tr>
-  <tr><td>Nombre1</td><td>NombreA</td></tr>
-  <tr><td>Nombre2</td><td>NombreB</td></tr>
-  <tr><td>Nombre3</td><td>NombreC</td></tr>
-  <tr><td>Nombre4</td><td>NombreD</td></tr>
-</table>
 
 
 ## ⭐ Key Components of the Project ⭐
