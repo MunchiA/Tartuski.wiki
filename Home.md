@@ -1,14 +1,14 @@
 # 📌 Index
 **[Project Info](https://github.com/MunchiA/Tartuski/wiki/Proyect-Info)**
 ## 🌐 Network
-- 🔹 **Ansible**
-- 🔹 **Active Directory (AD)**
-- 🔹 **Radius Server**
-- 🔹 **Print Server**
+- 🔹 **[Ansible](https://github.com/MunchiA/Tartuski/wiki/Ansible)**
+- 🔹 **[Active Directory (AD)](https://github.com/MunchiA/Tartuski/wiki/Active-Directory-(AD))**
+- 🔹 **[Radius Server](https://github.com/MunchiA/Tartuski/wiki/Radius-Server)**
+- 🔹 **[Print Server](https://github.com/MunchiA/Tartuski/wiki/Print-Server)**
 - 🔹 _(Pendiente)_
 
 ## ☁️ Cloud
-- 🔹 **AWS**
-- 🔹 **Azure**
+- 🔹 **[AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)**
+- 🔹 **[Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)**
   - ✨ *Entra ID*
   - ✨ *DNS Azure*
