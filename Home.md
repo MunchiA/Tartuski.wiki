@@ -1,6 +1,7 @@
 # 📌 Index
 **[Project Info](https://github.com/MunchiA/Tartuski/wiki/Proyect-Info)**
 ## 🌐 Network
+- 🔹 **[Fortinet](https://github.com/MunchiA/Tartuski/wiki/Fortinet)**
 - 🔹 **[Ansible](https://github.com/MunchiA/Tartuski/wiki/Ansible)**
 - 🔹 **[Active Directory (AD)](https://github.com/MunchiA/Tartuski/wiki/Active-Directory-(AD))**
 - 🔹 **[Radius Server](https://github.com/MunchiA/Tartuski/wiki/Radius-Server)**
