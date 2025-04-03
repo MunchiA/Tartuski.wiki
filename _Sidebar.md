@@ -3,7 +3,7 @@
 - [🏠 Inicio](https://github.com/MunchiA/Tartuski/wiki)
 - [📌 Información del Proyecto](https://github.com/MunchiA/Tartuski/wiki/Descripci%C3%B3n-del-proyecto)
 - [🛡️ Fortinet](https://github.com/MunchiA/Tartuski/wiki/Fortinet)
-    - [🛡️ PathUpgrade](https://github.com/MunchiA/Tartuski/wiki/Fortinet)
+    - [🛡️ PathUpgrade](https://github.com/MunchiA/Tartuski/wiki/Fortinet-Path-Upgrade)
 - [⚙️ Ansible](https://github.com/MunchiA/Tartuski/wiki/Ansible)
     - [📋 Inventario](https://github.com/MunchiA/Tartuski/wiki/Inventario)
     - [📡 Core & Distribución](https://github.com/MunchiA/Tartuski/wiki/Core-&-Distribuci%C3%B3n)
