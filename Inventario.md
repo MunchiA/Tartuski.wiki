@@ -1,1 +1,18 @@
-Inventario
+```yml
+all:
+  children:
+    cisco_switches:
+      hosts:
+        CD1:
+          ansible_host: 192.168.99.252
+        CD2:
+          ansible_host: 192.168.99.253
+        A1:
+          ansible_host: 192.168.99.3
+        A2:
+          ansible_host: 192.168.99.4
+  vars:
+    ansible_network_os: ios
+    ansible_connection: network_cli
+    ansible_ssh_common_args: '-o StrictHostKeyChecking=no'
+```
