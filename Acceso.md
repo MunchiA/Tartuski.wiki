@@ -1,4 +1,4 @@
-```bash
+```yml
 ##Configuracion A1
 - name: Configuración de Switch de Acceso - A1
   hosts: A1
