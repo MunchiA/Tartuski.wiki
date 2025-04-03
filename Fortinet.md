@@ -1,47 +1,48 @@
-En esta seccion proporcionaremos la configuración que hemos implementado en el Firewall Fortinet por medidas de seguiridad no podemos poner imagenes o configuraciones. Hemos implementado políticas de seguridad, VPN, control de acceso y otros mecanismos de protección en la red. Se han asignado IPs, configurado RADIUS, y verificado la conectividad antes de proceder con la implementación de las distintas funciones de seguridad.
+> [!TIP]
+> [Upgrade path](https://github.com/MunchiA/Tartuski/wiki/Fortinet-Path-Upgrade)
 
-
+En esta sección proporcionaremos la configuración que hemos implementado en el Firewall Fortinet por medidas de seguiridad no podemos poner imagenes o configuraciones. Hemos implementado políticas de seguridad, VPN, control de acceso y otros mecanismos de protección en la red. Se han asignado IPs, configurado RADIUS, y verificado la conectividad antes de proceder con la implementación de las distintas funciones de seguridad.
 
 **Configuración del Firewall**
 Se ha realizado la configuración inicial del firewall, asegurando que las reglas básicas de acceso y seguridad están establecidas correctamente. Esto incluye:
 
 * Asignación de interfaces de red y zonas de seguridad.
-  ![](image.png)
+  ![](images/Fortinet/FGeneral/image.png)
 * Configuración de reglas de tráfico entrante y saliente.
-  ![](image1.png)
+  ![](images/Fortinet/FGeneral/image1.png)
 * Habilitación de registros y monitoreo del tráfico.
-  ![](image2.png)
+  ![](images/Fortinet/FGeneral/image2.png)
 * Aplicación de actualizaciones y parches de seguridad.
-  ![](image3.png)
+  ![](images/Fortinet/FGeneral/image3.png)
 
 **Configuración de VPN SSL**
 Se configuró una VPN SSL para permitir el acceso remoto seguro a la red corporativa:
 
 * Creación de usuarios y asignación de credenciales.
-  ![](image4.png)
+  ![](images/Fortinet/FGeneral/image4.png)
 * Configuración de túneles SSL con cifrado seguro.
-  ![](image6.png)
+  ![](images/Fortinet/FGeneral/image6.png)
 * Implementación de políticas de acceso basado en grupos y perfiles de usuario.
-  ![](image7.png)
+  ![](images/Fortinet/FGeneral/image7.png)
 * Pruebas de conectividad y autenticación.
-  ![](image9.png)
-  ![](image8.png)
+  ![](images/Fortinet/FGeneral/image9.png)
+  ![](images/Fortinet/FGeneral/image8.png)
 
 **Configuración de Filtrado Web**
 Se implementó un sistema de filtrado de contenido web para restringir el acceso a sitios no autorizados:
 
 * Creación de perfiles de filtrado basados en categorías.
-  ![](image19.png)
+  ![](images/Fortinet/FGeneral/image19.png)
 * Aplicación de reglas de filtrado según usuarios.
-  ![](image20.png)
+  ![](images/Fortinet/FGeneral/image20.png)
 
 **Implementación de Control de Aplicaciones**
 Se configuró el control de aplicaciones para gestionar el uso de software dentro de la red:
 
 * Identificación y clasificación de aplicaciones.
-  ![](image22.png)
+  ![](images/Fortinet/FGeneral/image22.png)
 * Definición de reglas para bloquear o permitir aplicaciones específicas.
-  ![](image23.png)
+  ![](images/Fortinet/FGeneral/image23.png)
 
 **Configuración de IPS (Intrusion Prevention System)**
 Se implementó un sistema de prevención de intrusiones para detectar y mitigar ataques:
@@ -61,12 +62,12 @@ Se establecieron reglas de NAT para gestionar la traducción de direcciones en l
 Se integró Fortinet con un servidor LDAP para la autenticación centralizada de usuarios:
 
 * Configuración del servidor LDAP en Fortinet.
-  ![](image12.png)
+  ![](images/Fortinet/FGeneral/image12.png)
 * Prueba de conexión y sincronización de usuarios.
-  ![](image13.png)
-  ![](image17.png)
-  ![](image16.png)
-  ![](image18.png)
+  ![](images/Fortinet/FGeneral/image13.png)
+  ![](images/Fortinet/FGeneral/image17.png)
+  ![](images/Fortinet/FGeneral/image16.png)
+  ![](images/Fortinet/FGeneral/image18.png)
 
 **Configuración de RADIUS en Fortinet**
 Se configuró la autenticación mediante RADIUS para mejorar la seguridad en la gestión de accesos:
