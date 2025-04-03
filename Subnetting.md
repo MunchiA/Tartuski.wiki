@@ -3,6 +3,7 @@
 ##  Subnetting IP
 ![Captura desde 2025-04-03 23-57-04](https://github.com/user-attachments/assets/d5de9a1e-f2b8-43ab-8426-8297cf0f3293)
 ##  Subnetting Bocas
-![Captura desde 2025-04-03 23-59-02](https://github.com/user-attachments/assets/3788842b-05ff-4bf5-8091-03dc904d82e2)
+![Captura desde 2025-04-04 00-00-25](https://github.com/user-attachments/assets/c33ccf7d-faf8-4af8-9949-2efcdb4d1ac4)
+
 
 
