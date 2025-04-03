@@ -1,5 +1,5 @@
 # 📌 Index
-**[Descripción-del-proyecto](https://github.com/MunchiA/Tartuski/wiki/Descripción-del-proyecto)**
+**[Descripción del proyecto](https://github.com/MunchiA/Tartuski/wiki/Descripción-del-proyecto)**
 ## 🌐 Network
 - 🔹 **[Fortinet](https://github.com/MunchiA/Tartuski/wiki/Fortinet)**
 - 🔹 **[Ansible](https://github.com/MunchiA/Tartuski/wiki/Ansible)**
