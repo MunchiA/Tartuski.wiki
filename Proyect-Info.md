@@ -1,34 +1,24 @@
-# Hybrid Infrastructure Project
+⭐ **Infraestructura Híbrida** ⭐
 
-Our project aims to implement a hybrid infrastructure that combines Azure and Amazon AWS services, integrating various essential components to optimize the operation of our network and organizational resources. This hybrid solution will allow us to leverage the best of both environments, merging the flexibility and scalability of the cloud with the stability of on-premises infrastructure.
+Nuestro proyecto tiene como objetivo implementar una infraestructura híbrida que combine los servicios de Azure y Amazon AWS, integrando diversos componentes esenciales para optimizar la operación de nuestra red y los recursos de nuestra organización. Esta solución híbrida nos permitirá aprovechar lo mejor de ambos entornos, fusionando la flexibilidad y escalabilidad de la nube con la estabilidad de la infraestructura local.
 
+⭐ **Componentes Clave del Proyecto** ⭐
 
-## ⭐ Key Components of the Project ⭐
+* **Servidor RADIUS:** Instalaremos un servidor RADIUS encargado de la autenticación de usuarios y la gestión de accesos. Esto garantizará que únicamente el personal autorizado pueda conectarse a la red y utilizar los recursos, incrementando la seguridad y el control de las conexiones.
+* **Firewall Fortinet:** Implementaremos un firewall de la marca Fortinet, diseñado para proteger nuestra red contra amenazas externas, ataques cibernéticos y vulnerabilidades. Este dispositivo proporcionará una barrera de seguridad robusta que ayudará a mantener la integridad y confidencialidad de la información.
+* **Alta Disponibilidad con AWS:** Aprovecharemos los servicios de alta disponibilidad de Amazon AWS, asegurando un funcionamiento continuo y resiliente incluso en situaciones de fallo o sobrecarga. Esto es fundamental para minimizar tiempos de inactividad y garantizar que nuestros servicios críticos estén siempre operativos.
+* **Telefonía IP, Puntos de Acceso y Equipos Periféricos:** Integraremos soluciones de telefonía IP, puntos de acceso inalámbrico (AP) y dispositivos como impresoras, lo que facilitará una comunicación fluida y el acceso a recursos en toda nuestra organización.
+* **Active Directory en Azure:** Utilizaremos Active Directory alojado en Azure para una gestión centralizada de usuarios y control de accesos. Esta herramienta nos permitirá asignar permisos, seguir actividades y mantener una política de seguridad uniforme en todo nuestro entorno.
 
-- **RADIUS Server**: We will install a RADIUS server responsible for user authentication and access management. This will ensure that only authorized personnel can connect to the network and use the resources, increasing security and control over the connections.
+👍 **Ventajas y Ampliaciones del Sistema** 👍
 
-- **Fortinet Firewall**: We will implement a Fortinet firewall designed to protect our network from external threats, cyberattacks, and vulnerabilities. This device will provide a robust security barrier to help maintain the integrity and confidentiality of information.
+La implementación de este sistema nos permitirá gestionar centralizadamente todos nuestros recursos a través de plataformas en la nube, garantizando alta disponibilidad, seguridad y escalabilidad. Además, se asegurará una integración perfecta entre la infraestructura on-premises y los servicios en la nube, ofreciendo una solución flexible y eficiente para la gestión de dispositivos y usuarios en nuestra red corporativa.
 
-- **High Availability with AWS**: We will leverage Amazon AWS's high availability services, ensuring continuous and resilient operation even in cases of failure or overload. This is crucial for minimizing downtime and ensuring our critical services are always operational.
+Entre los beneficios adicionales se destacan:
 
-- **IP Telephony, Access Points, and Peripheral Devices**: We will integrate IP telephony solutions, wireless access points (APs), and devices such as printers, facilitating smooth communication and access to resources across our organization.
+* **Gestión Centralizada y Monitorización:** Nuestra plataforma nos permitirá monitorear en tiempo real el estado de la red, identificar posibles incidencias y aplicar soluciones de manera proactiva. Se implementarán herramientas de análisis y gestión que nos ayudarán a optimizar el rendimiento y detectar cualquier anomalía en el sistema.
+* **Flexibilidad y Escalabilidad:** La infraestructura híbrida facilitará la adaptación a futuras necesidades de crecimiento o cambios en la demanda. La posibilidad de escalar recursos de forma dinámica nos permitirá responder de manera ágil a nuevos desafíos y oportunidades.
+* **Integración de Tecnologías Modernas:** Al combinar servicios en la nube con sistemas locales, nuestro proyecto sentará las bases para incorporar futuras tecnologías, permitiendo una transformación digital continua. Esto no solo modernizará nuestra infraestructura actual, sino que también abrirá la puerta a innovaciones que pueden mejorar la productividad y competitividad de nuestro grupo.
+* **Optimización de Recursos y Reducción de Costos:** La centralización y automatización de la gestión de la red reducirá la carga operativa y optimizará el uso de los recursos tecnológicos, lo que se traducirá en una mayor eficiencia operativa y una posible reducción de costos a largo plazo.
 
-* **Active Directory in Azure**: We will use Active Directory hosted on Azure for centralized user management and access control. This tool will allow us to assign permissions, track activities, and maintain uniform security policies across our environment.
-
-## 👍 System Advantages and Expansions 👍
-
-The implementation of this system will allow us to centrally manage all our resources through cloud platforms, ensuring high availability, security, and scalability. Additionally, it will ensure seamless integration between on-premises infrastructure and cloud services, offering a flexible and efficient solution for managing devices and users within our corporate network.
-
-### Additional Benefits Include:
-
-- **Centralized Management and Monitoring**: Our platform will allow us to monitor the network's status in real-time, identify potential issues, and apply solutions proactively. We will implement analysis and management tools to help us optimize performance and detect any anomalies in the system.
-
-- **Flexibility and Scalability**: The hybrid infrastructure will make it easier to adapt to future growth needs or changes in demand. The ability to dynamically scale resources will allow us to respond quickly to new challenges and opportunities.
-
-- **Integration of Modern Technologies**: By combining cloud services with on-premises systems, our project will lay the foundation for incorporating future technologies, enabling continuous digital transformation. This will not only modernize our current infrastructure but also open the door to innovations that can enhance productivity and competitiveness within our group.
-
-- **Resource Optimization and Cost Reduction**: The centralization and automation of network management will reduce operational overhead and optimize the use of technological resources, leading to greater operational efficiency and potential long-term cost savings.
-
-## Conclusion
-
-In summary, our group is committed to the efficiency, security, and modernization of our technological infrastructure. By integrating Azure and Amazon AWS services, we will be able to centrally and securely manage all our devices and users, ensuring a highly available environment ready to face the challenges of the future.
+En resumen, nuestro proyecto apuesta por la eficiencia, la seguridad y la modernización de nuestra infraestructura tecnológica. Al integrar los servicios de Azure y Amazon AWS, podremos gestionar de manera centralizada y segura todos nuestros dispositivos y usuarios, garantizando un entorno altamente disponible y preparado para afrontar los retos del futuro.
