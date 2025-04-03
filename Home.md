@@ -9,7 +9,7 @@
 - 🔹 **[Active Directory (AD)](https://github.com/MunchiA/Tartuski/wiki/Active-Directory-(AD))**
 - 🔹 **[Radius Server](https://github.com/MunchiA/Tartuski/wiki/Radius-Server)**
 - 🔹 **[Acces Point](https://github.com/MunchiA/Tartuski/wiki/Access-point)**
-- 🔹 **[Central telefónica](https://github.com/MunchiA/Tartuski/wiki/Central-telefonica**
+- 🔹 **[Central telefónica](https://github.com/MunchiA/Tartuski/wiki/Central-telefonica)**
 
 ## ☁️ Cloud
 - 🔹 **[AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)**
