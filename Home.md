@@ -1,7 +1,7 @@
 # 📌 Índice
 **[Descripción del proyecto](https://github.com/MunchiA/Tartuski/wiki/Descripción-del-proyecto)**
 
-[Topología](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Topologia.drawio&dark=0#Uhttps://drive.google.com/uc?id=1sC43UagteNJ_zNgsm2h_-D5wXUawTHiv&export=download)
+**[Topología](https://viewer.diagrams.net/?tags=%7B%7D&lightbox=1&highlight=0000ff&edit=_blank&layers=1&nav=1&title=Topologia.drawio&dark=0#Uhttps://drive.google.com/uc?id=1sC43UagteNJ_zNgsm2h_-D5wXUawTHiv&export=download)**
 
 ## 🌐 Network
 - 🔹 **[Fortinet](https://github.com/MunchiA/Tartuski/wiki/Fortinet)**
