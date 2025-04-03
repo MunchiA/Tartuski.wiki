@@ -11,5 +11,3 @@
 ## ☁️ Cloud
 - 🔹 **[AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)**
 - 🔹 **[Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)**
-  - ✨ *Entra ID*
-  - ✨ *DNS Azure*
