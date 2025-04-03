@@ -10,5 +10,5 @@
 - [🛡️ Fortinet](Fortinet.md)
 - [📋 Inventario](Inventario.md)
 - [🖨️ Servidor de Impresión](Print-Server.md)
-- [📌 Información del Proyecto](Proyect-Info.md)
+- [📌 Información del Proyecto](Descripción-del-proyecto.md)
 - [🔄 Servidor RADIUS](Radius-Server.md)
