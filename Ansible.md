@@ -25,3 +25,9 @@ Cuando ya tenemos creado inventory pasaremos a dividir los 4 switches en **Distr
 * [Inventario](https://github.com/MunchiA/Tartuski/wiki/Inventario)
 * [Acceso](https://github.com/MunchiA/Tartuski/wiki/Acceso)
 * [Core & Distribución](https://github.com/MunchiA/Tartuski/wiki/Core-&-Distribuci%C3%B3n)
+
+> [!CAUTION]
+> Es necesario tener un archivo **.env** en el cual se indique el usuario y contraseña  
+> `ansible_user: usuario`  
+> `ansible_password: password`
+
