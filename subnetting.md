@@ -1,1 +1,5 @@
-![](https://docs.google.com/spreadsheets/d/e/2PACX-1vSxEkxZoPsLk6-7j1wDllrDW7v8EMpkz_ZDMa5l7iPH-FgHAMr-T79ygvl7qxWN4a4C8JNQlDqxP7oS/pubhtml)
+##  VLANS
+##  Subnetting IP
+##  Subnetting Bocas
+
+
