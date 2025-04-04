@@ -12,5 +12,6 @@
     - [🔑 Acceso](https://github.com/MunchiA/Tartuski/wiki/Acceso)
 - [🖥️ Active Directory](https://github.com/MunchiA/Tartuski/wiki/Active-Directory-(AD))
 - [🔄 Servidor RADIUS](https://github.com/MunchiA/Tartuski/wiki/Radius-Server)
+- [📞 Central telefónica](https://github.com/MunchiA/Tartuski/wiki/Central-telef%C3%B3nica)
 - [☁️ AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)
 - [🔵 Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)
