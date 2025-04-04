@@ -48,15 +48,16 @@ Se configuró el control de aplicaciones para gestionar el uso de software dentr
 Se implementó un sistema de prevención de intrusiones para detectar y mitigar ataques:
 
 * Habilitación de firmas IPS y actualización de base de datos.
-* Configuración de perfiles de inspección.
-* Aplicación de reglas de detección y respuesta automática.
 
+* Configuración de perfiles de inspección.
+![alt text](images/Fortinet/FGeneral/image24.png)
+* Aplicación de reglas de detección y respuesta automática.
+![alt text](images/Fortinet/FGeneral/image25.png)
 **Configuración de NAT en Fortinet**
 Se establecieron reglas de NAT para gestionar la traducción de direcciones en la red:
 
 * Configuración de NAT estático y dinámico.
-* Definición de políticas de reenvío de puertos.
-* Pruebas de conectividad y acceso externo.
+![alt text](images/Fortinet/FGeneral/image26.png)
 
 **Conexión con LDAP**
 Se integró Fortinet con un servidor LDAP para la autenticación centralizada de usuarios:
