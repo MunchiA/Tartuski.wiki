@@ -13,5 +13,6 @@
 - [🖥️ Active Directory](https://github.com/MunchiA/Tartuski/wiki/Active-Directory-(AD))
 - [🔄 Servidor RADIUS](https://github.com/MunchiA/Tartuski/wiki/Radius-Server)
 - [📞 Central telefónica](https://github.com/MunchiA/Tartuski/wiki/Central-telef%C3%B3nica)
+    - [🔧 Instalación de FreePBX y Asterisk](https://github.com/MunchiA/Tartuski/wiki/Instalaci%C3%B3n-de-FreePBX-y-Asterisk)
 - [☁️ AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)
 - [🔵 Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)
