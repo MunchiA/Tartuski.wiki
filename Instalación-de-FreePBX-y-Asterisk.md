@@ -46,3 +46,27 @@ Seleccionamos el entorno gráfico que mejor se adapte a nuestras especificacione
 
 Después del reinicio, al iniciar la máquina, veremos la **MAC** y la **IP por defecto**. Posteriormente, podremos cambiar la IP a la que necesitemos.
 
+```plaintext
+Usuario: USER 
+Contraseña: PASSWORD
+```
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXc3fxDxG8l0KldN-J8jGaqhAWnukxIc3NwWu_EuYm2RtFb6Ww2JOGxxs0-7dPZE3UukSihBdI6JVCIys2EA-ZRWWIyUGwwc4OQ4xpNhD4ddQQck9uDP2pJpzNe1Rz90rpT8O7T4Ng?key=JQ4KEYmUVidt_EEHC-eET94a)
+
+### 🔹 Acceso vía web
+
+Ahora podemos acceder a la interfaz web utilizando la **IP asignada**.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfhoWd3bB87BvKMEPJZ_AjYvVhWv6aQvZBQIt6mxq4aN0uuUpE9G_CrLPrnowgKFC3Oq7p1oYvNyiiV_b24jLa541PLh9Qbl93suwFZutdWAUjmi-gOagCsdsS-iZbJgt4WCwac?key=JQ4KEYmUVidt_EEHC-eET94a)
+
+### 🔹 Especificación de credenciales
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfPP8Q5auO0SZBYUdLZZhXcCw-5DiaTDJhXwP4_n-Rh7Fx9_d_CnewqfynWkRaDy6H9hqrAtk2XwYnWh0Xn0raHwfy1OO-YGTyzIgLv6oZul1VHmP1QzmCAtFU6Y0pFVNY3w1ylNQ?key=JQ4KEYmUVidt_EEHC-eET94a)
+
+Ingresamos el usuario y contraseña:
+
+```plaintext
+Usuario: USER
+Contraseña: PASSWORD
+```
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdkjyM42eB0_4H3G6J6XpuOcOLADgCeeidku4XSbDxrKZjQPJfzQCg8UDcovAe7jo6n8hDcqHb9q1hM3Qajb5G_tGRQNYYS0gnIdG3Q0xt2oJQDFcHL-PtRyf0H25XfVqXuCTFr?key=JQ4KEYmUVidt_EEHC-eET94a)
