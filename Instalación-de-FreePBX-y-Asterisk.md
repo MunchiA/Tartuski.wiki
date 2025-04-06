@@ -34,6 +34,7 @@ Para instalar FreePBX en VirtualBox, configuramos la VM con los siguientes pará
 ### 🔹 Selección del entorno gráfico
 
 Seleccionamos el entorno gráfico que mejor se adapte a nuestras especificaciones, en este caso **VGA**.
+
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe7SsvDMuwCmG9fXrTftZbDJ_A7UmuXb39ll-k8QZ0DBpU20TbK_3EjC1eamoirS4JpBc10MP27wFrJNNNRsyj_7K88lnCEoAr0sFkhoXnKD3Ck1ezy3L6rCgUTxn5-1or599Ji?key=JQ4KEYmUVidt_EEHC-eET94a)
 ### 🔹 Instalación automática
 
