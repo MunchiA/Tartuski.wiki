@@ -12,14 +12,14 @@ Dentro del **Access Point**, seguimos los siguientes pasos:
    * **Key-1**:
      Hace referencia a la **Clave compartida** o **Shared Key** que configuramos previamente en el servidor RADIUS.
 
-   ![](image.png)
+   ![image](https://github.com/user-attachments/assets/8c6ec78b-e6b9-4eca-b0a1-0e0b2fc8fe1d)
 
 3. Veremos que debajo está el **protocolo** que usamos anteriormente:
    `802.1`
    Este es el protocolo comúnmente usado para accesos a redes inalámbricas (wireless). En este modelo de AP, es el protocolo estándar.
 
 4. A continuación, debemos especificar el **método PEAP** de Microsoft, y el **usuario administrador**, el cual utilizará también el certificado correspondiente.
-   ![](image1.png)
+   ![image](https://github.com/user-attachments/assets/75fa6e14-0f32-4557-81fb-a01780db03cf)
 
 5. Por último, es importante especificar el tipo de **seguridad**:
 
