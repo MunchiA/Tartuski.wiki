@@ -16,7 +16,7 @@ En esta imagen se aprecia que ya se han creado dos extensiones, listas para real
 
 ## 2. Configuración de teléfono cisco (SPA509G)
 
-En esta imagen se muestra la configuración del teléfono Cisco SPA509G, donde el usuario puede ingresar el número de extensión y otros parámetros necesarios. Estos datos permiten que el dispositivo se conecte al servidor y obtenga la información necesaria para establecer la comunicación.
+En esta imagen se muestra la configuración del teléfono Cisco SPA509G, donde se puede ingresar el número de extensión y otros parámetros necesarios. Estos datos permiten que el dispositivo se conecte al servidor y obtenga la información necesaria para establecer la comunicación.
 
 ![image](https://github.com/user-attachments/assets/7e0b06c7-cac4-4b66-b2c8-87024719e369)
 
