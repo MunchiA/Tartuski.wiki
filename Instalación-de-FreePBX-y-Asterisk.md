@@ -62,12 +62,3 @@ Ahora podemos acceder a la interfaz web utilizando la **IP asignada**.
 ### 🔹 Especificación de credenciales
 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfPP8Q5auO0SZBYUdLZZhXcCw-5DiaTDJhXwP4_n-Rh7Fx9_d_CnewqfynWkRaDy6H9hqrAtk2XwYnWh0Xn0raHwfy1OO-YGTyzIgLv6oZul1VHmP1QzmCAtFU6Y0pFVNY3w1ylNQ?key=JQ4KEYmUVidt_EEHC-eET94a)
-
-Ingresamos el usuario y contraseña:
-
-```plaintext
-Usuario: USER
-Contraseña: PASSWORD
-```
-
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdkjyM42eB0_4H3G6J6XpuOcOLADgCeeidku4XSbDxrKZjQPJfzQCg8UDcovAe7jo6n8hDcqHb9q1hM3Qajb5G_tGRQNYYS0gnIdG3Q0xt2oJQDFcHL-PtRyf0H25XfVqXuCTFr?key=JQ4KEYmUVidt_EEHC-eET94a)
