@@ -19,6 +19,7 @@ Dentro del **Access Point**, seguimos los siguientes pasos:
    Este es el protocolo comúnmente usado para accesos a redes inalámbricas (wireless). En este modelo de AP, es el protocolo estándar.
 
 4. A continuación, debemos especificar el **método PEAP** de Microsoft, y el **usuario administrador**, el cual utilizará también el certificado correspondiente.
+   
    ![image](https://github.com/user-attachments/assets/75fa6e14-0f32-4557-81fb-a01780db03cf)
 
 5. Por último, es importante especificar el tipo de **seguridad**:
