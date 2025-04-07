@@ -24,3 +24,22 @@ En esta imagen se muestra la configuración del teléfono Cisco SPA509G, donde s
 
 > [!TIP]
 > [Enlace de teléfono virtual ](https://www.microsip.org/download/MicroSIP-3.21.6.exe?5)
+
+Una vez descargado el teléfono virtual lo que haremos es agregar una cuenta donde le facilitaremos los datos del usuario y la extensión para la correcta conexión con el servidor.
+
+![image](https://github.com/user-attachments/assets/e988d11f-e1dc-484d-a81e-eb92fdc884e2)
+
+Aquí tenemos un ejemplo de cómo haríamos la configuración al usuario.
+
+![image](https://github.com/user-attachments/assets/090fd978-0d35-4223-b762-6784887bd4bc)
+
+Una vez hecha la configuración nos aparecerá en verde que ya estamos conectados, lo que nos indicará que la cuenta se ha vinculado exitosamente con el servidor. Esto nos permitirá, a partir de ese momento, realizar llamadas entre los teléfonos Cisco y los virtuales, garantizando una comunicación fluida y efectiva.
+ 
+![image](https://github.com/user-attachments/assets/59574145-0a67-4136-bd00-c5d9ca130925)
+
+## 3. Monitorización
+
+Como se puede ver este es el dashboard de FreePBX es como el panel de control del sistema de telefonía: te muestra de un vistazo si todo está funcionando bien. Por ejemplo, te indica cuántas personas están conectadas, si las líneas para llamar afuera están ocupadas y cuánto tiempo lleva encendido el sistema. También incluye gráficos que te ayudan a ver la actividad, como picos de llamadas en ciertos momentos, y te avisa si la conexión a internet o el uso del disco están muy cargados. En resumen, es una herramienta sencilla para saber si los teléfonos están en orden o si algo necesita atención.
+
+![image](https://github.com/user-attachments/assets/7b5706a1-7398-4220-a253-d89a108c322a)
+
