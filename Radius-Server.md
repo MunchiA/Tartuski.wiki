@@ -66,7 +66,7 @@ Añadimos los usuarios que querramos que utilicen dicho wifi
 
 Especificamos este grupo en las directivas del servidor NPS:
 
-<p align="center">
+<p>
   <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcc-C-qcW1X_m1XofCB0bDXVvQFJLAghL5TmB8XA1AP3sG4mf6EhKssvxdmDW2ze0G3PGD7lPTCtg3I4kSzDNq3JQhE68IXTl3cxanyRwhByrNnctkjH1y158EEkRqrhUKi2v6z?key=ABYD8sZADmcxyZvwIoMDfU4u" width="45%">
   <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXdMOfBP7LA-mFN1GZRj2N3lG0GtJ_XO6uRaUKtdje3QmbkOuzrzQUJgPeO11d2c7IjznhZJSGdCGdOi07-h15TAiu0h8iEwlgvccTnFxHQuvKtF95qR02OPqKWHc9gXReEtU0TZ?key=ABYD8sZADmcxyZvwIoMDfU4u" width="45%">
 </p>
@@ -78,9 +78,9 @@ Como usamos PEAP, necesitamos un **certificado digital** en el servidor. Este ú
 
 Para generar el certificado, debemos instalar la característica **Servicio de certificados de Active Directory**.
 
-<p align="center">
+<p>
   <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXev6_af1BGPB0M18C9wIpFdi0uoSWK_STAk8HpQVgLu8bVIjnzkg7-WvoFaiUlQeCJRCJW8chUgq2FIP7SlEpDPzXUdhTaDI4k-Cwh2iqewOMCxvLuoOM_8H4ehUElwpQPOKcS0?key=ABYD8sZADmcxyZvwIoMDfU4u" width="45%">
-  <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXckmmFMrjAb6eu6GQhgaGu59ZQVQRIMmyLQ_XMPfp8iypANDDdcnlLFQtE-JezGSbG0row_eneCNbRgq9IKEN52DGg-ivfjME5aQewdmO0Hq2Q2W4lT6-iZASS3iNNe_2MCklrPTw?key=ABYD8sZADmcxyZvwIoMDfU4u" width="45%">
+  <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXckmmFMrjAb6eu6GQhgaGu59ZQVQRIMmyLQ_XMPfp8iypANDDdcnlLFQtE-JezGSbG0row_eneCNbRgq9IKEN52DGg-ivfjME5aQewdmO0Hq2Q2W4lT6-iZASS3iNNe_2MCklrPTw?key=ABYD8sZADmcxyZvwIoMDfU4u" width="30.5%">
 </p>
 
 Agregamos la **Entidad de Certificación**, que es la que nos interesa.![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeHC4L9jVnx72Sw1zVPaTFtr9KAnW1mt8NRoNYCKxM7vg4fNH9GLlI7KGJq2f4yOCjQc6hcxMe15b1_xS2RrntzrL_XEbQC87DWe2TCDQWMHXEhNBtXLUPB9WVW_lxnYHBM9m_k5g?key=ABYD8sZADmcxyZvwIoMDfU4u)
@@ -102,9 +102,9 @@ En nuestro caso, nos interesa el complemento que administra los certificados:
 ![Abrir MMC](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdL-_gEfPrYeAxfQOK3sGIOd163fIWsZF0tszgNXni6WqrpJ3zE9XYhGXO6-cXU7Cbkjl9IYwScx7r0NEfSHUq86Npgfs32WQnZ6mXZUufqQzBIoPj3RtFsaXBZwf_iC4EghDzD?key=ABYD8sZADmcxyZvwIoMDfU4u)
 
 Añadimos el complemento de **certificados** seleccionando el equipo local:
-<p align="center">
+<p >
   <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXc1_3TEXKsgV3I1IT3mhYqZeP00BRt_jaL4jUn55cH8rVFP8Bto8sL9sPrtW_Bjl1EzdBhizNfZFvygBttcCjlpgaYlbv91LKfiZ5JUblqe-NQMMdqCQpLLd12tgdM8sfrlc70Tpw?key=ABYD8sZADmcxyZvwIoMDfU4u" width="45%">
-  <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcCiXDYY6cHsyl7zBqopVFFxV6qz-z5FxgojnW7b_MXlcjfhGM9d3hDVm25ZpXXsu75nstwRaUvycCF_-WFqbTGKLxd9ERvE_e2jmm6pfInAlpltlAvv8M-6AQcl8yWhvX2bGx8gg?key=ABYD8sZADmcxyZvwIoMDfU4u" width="45%">
+  <img src="https://lh7-rt.googleusercontent.com/docsz/AD_4nXcCiXDYY6cHsyl7zBqopVFFxV6qz-z5FxgojnW7b_MXlcjfhGM9d3hDVm25ZpXXsu75nstwRaUvycCF_-WFqbTGKLxd9ERvE_e2jmm6pfInAlpltlAvv8M-6AQcl8yWhvX2bGx8gg?key=ABYD8sZADmcxyZvwIoMDfU4u" width="40%">
 </p>
 
 Una vez abierto el árbol de certificados, procedemos a crear un nuevo certificado para RADIUS desde PowerShell con el siguiente comando:
