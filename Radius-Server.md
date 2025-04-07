@@ -1,4 +1,4 @@
-🛠 Instalación del Servidor RADIUS en Windows Server 2022
+## 🛠 Instalación del Servidor RADIUS en Windows Server 2022
 
 ## 1\. Añadir NPS
 
@@ -127,3 +127,6 @@ Por último, volvemos a la configuración del cliente que queremos agregar a nue
 ### Configuración final del cliente RADIUS
 
 ![Configuración cliente RADIUS](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdRJ4e8W5qy2R5MiqIBqBrunksAZVtFP2HvfiSef93_h7zMhTt4C2Qa87hpgL8LLRccnuJCNGgUEtOXCUPuma9DyFgNsqI8A_CQgWB4J2Ph2mEAuPj6VTzjQLOzwBmT9P-U8zis0Q?key=ABYD8sZADmcxyZvwIoMDfU4u)
+
+> [!IMPORTANT]
+> Configuracion AP [AP y RADIUS server](https://github.com/MunchiA/Tartuski/wiki/Instalaci%C3%B3n-de-FreePBX-y-Asterisk)
