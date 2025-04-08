@@ -32,6 +32,8 @@
           - name VoIP
           - vlan 70
           - name WIFI
+          - vlan 99
+          - name ADMINISTRACION
           - vlan 999
           - name PARKING
    
@@ -152,6 +154,8 @@
           - name VoIP
           - vlan 70
           - name WIFI
+          - vlan 99
+          - name ADMINISTRACION
           - vlan 999
           - name PARKING
    
