@@ -30,6 +30,8 @@
           - name MANTENIMIENTO
           - vlan 60
           - name VoIP
+          - vlan 70
+          - name WIFI
           - vlan 999
           - name PARKING
    
@@ -69,7 +71,7 @@
           - mls qos trust cos
           - switchport voice vlan 60
           - interface g1/0/23
-          - switchport access vlan 99
+          - switchport access vlan 70
           - interface g1/0/24
           - switchport access vlan 40
 
@@ -109,6 +111,7 @@
           - spanning-tree VLAN 40 root secondary
           - spanning-tree VLAN 50 root secondary
           - spanning-tree VLAN 60 root secondary
+          - spanning-tree VLAN 70 root secondary
           - spanning-tree VLAN 99 root secondary
 
     - name: Guardamos configuracion A1
@@ -147,6 +150,8 @@
           - name MANTENIMIENTO
           - vlan 60
           - name VoIP
+          - vlan 70
+          - name WIFI
           - vlan 999
           - name PARKING
    
@@ -176,14 +181,14 @@
     - name: Habilitar bocas Access
       cisco.ios.ios_config:
         lines:
-          - interface range g1/0/13-14, g1/0/23-24
+          - interface range g1/0/13-14, g1/0/24
           - switchport mode access
           - no shutdown
           - interface g1/0/13
           - switchport access vlan 50
           - mls qos trust cos
           - switchport voice vlan 60
-          - interface range g1/0/14, g1/0/23
+          - interface range g1/0/14
           - switchport access vlan 20
           - interface g1/0/24
           - switchport access vlan 40
@@ -200,7 +205,7 @@
     - name: Configurar PortFast y BPDU Guard
       cisco.ios.ios_config:
         lines:
-          - interface range g1/0/13-14, g1/0/23-24
+          - interface range g1/0/13-14, g1/0/24
           - spanning-tree portfast
           - spanning-tree bpduguard enable
 
@@ -208,7 +213,7 @@
     - name: Configurar Switch Port Security
       cisco.ios.ios_config:
         lines:
-          - interface range g1/0/13-14, g1/0/23-24
+          - interface range g1/0/13-14, g1/0/24
           - switchport mode access
           - switchport port-security
           - switchport port-security maximum 2
@@ -225,6 +230,7 @@
           - spanning-tree VLAN 40 root secondary
           - spanning-tree VLAN 50 root secondary
           - spanning-tree VLAN 60 root secondary
+          - spanning-tree VLAN 70 root secondary
           - spanning-tree VLAN 99 root secondary
 
     - name: Guardamos configuracion A2
