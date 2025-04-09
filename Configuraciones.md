@@ -1,1 +1,1 @@
-COnfiguraciones
+Configuraciones
