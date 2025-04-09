@@ -48,4 +48,4 @@ Como se puede ver este es el dashboard de FreePBX es como el panel de control de
 > [!IMPORTANT]
 > [Configuraciones](https://github.com/MunchiA/Tartuski/wiki/Configuraciones)
 
-En el siguiente apartado se presentan configuraciones que, si bien no son estrictamente obligatorias, sí se consideran altamente recomendadas para un funcionamiento óptimo.
+En este apartado se presentan configuraciones que, si bien no son estrictamente obligatorias, sí se consideran altamente recomendadas para un funcionamiento óptimo.
