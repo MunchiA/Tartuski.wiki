@@ -37,9 +37,13 @@ Una vez hecha la configuración nos aparecerá en verde ✅ que ya estamos conec
  
 ![image](https://github.com/user-attachments/assets/59574145-0a67-4136-bd00-c5d9ca130925)
 
-## 3. Monitorización
+## 4. Monitorización
 
 Como se puede ver este es el dashboard de FreePBX es como el panel de control del sistema de telefonía: te muestra de un vistazo si todo está funcionando bien. Por ejemplo, te indica cuántas personas están conectadas, si las líneas para llamar afuera están ocupadas y cuánto tiempo lleva encendido el sistema.🖥️💡 También incluye gráficos 📊 que te ayudan a ver la actividad, como picos de llamadas en ciertos momentos, y te avisa si la conexión a internet 🌐 o el uso del disco están muy cargados. En resumen, es una herramienta sencilla para saber si los teléfonos están en orden o si algo necesita atención. 🔍✅
 
 ![image](https://github.com/user-attachments/assets/7b5706a1-7398-4220-a253-d89a108c322a)
 
+## 5. Configuraciones
+
+> [!TIP]
+> [Configuraciones](https://github.com/MunchiA/Tartuski/wiki/Configuraciones)
