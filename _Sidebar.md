@@ -15,5 +15,6 @@
     - [📒 Conexión AP](https://github.com/MunchiA/Tartuski/wiki/Conexi%C3%B3n-AP)
 - [📞 Central telefónica](https://github.com/MunchiA/Tartuski/wiki/Central-telef%C3%B3nica)
     - [🔧 Instalación de FreePBX y Asterisk](https://github.com/MunchiA/Tartuski/wiki/Instalaci%C3%B3n-de-FreePBX-y-Asterisk)
+    - [🧩 Configuraciones](https://github.com/MunchiA/Tartuski/wiki/Configuraciones)
 - [☁️ AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)
 - [🔵 Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)
