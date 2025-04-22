@@ -1,4 +1,5 @@
-Cuando conectemos el Access Point y accedamos vía web, se iniciará el asistente de configuración inicial. A continuación, se detallan los pasos que hemos realizado:
+> [!TIP]
+> Cuando conectemos el Access Point y accedamos vía web, se iniciará el asistente de configuración inicial. A continuación, se detallan los pasos que hemos realizado:
 
 ## **1. Firmware Upgrade**
 * En esta sección se nos informa del firmware actualmente instalado y se ofrece la posibilidad de actualizarlo en caso de que haya una versión más reciente.
