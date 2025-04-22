@@ -1,9 +1,9 @@
 ##  VLANS
-![Captura desde 2025-04-03 23-58-39](https://github.com/user-attachments/assets/cc9d08bf-3538-4a72-a435-1722a031ec8f)
+![imagen](https://github.com/user-attachments/assets/90e22da2-2d24-4f2f-85ac-b28b876a78b6)
 ##  Subnetting IP
-![Captura desde 2025-04-03 23-57-04](https://github.com/user-attachments/assets/d5de9a1e-f2b8-43ab-8426-8297cf0f3293)
+![imagen](https://github.com/user-attachments/assets/71e31db4-54cf-4691-8c95-2e782ec3d12d)
 ##  Subnetting Bocas
-![Captura desde 2025-04-04 00-00-25](https://github.com/user-attachments/assets/c33ccf7d-faf8-4af8-9949-2efcdb4d1ac4)
+![imagen](https://github.com/user-attachments/assets/7c947c2a-c517-4b06-b246-09eecb1d7ac9)
 
 
 
