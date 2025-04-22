@@ -19,7 +19,8 @@
 ## **4. Single Point Setup – Set a Cluster**
 * Aquí podemos decidir si queremos establecer un clúster con otros puntos de acceso. En nuestro caso, no configuramos esta opción, ya que no usaremos Single Point Setup.
 
-![image](https://github.com/user-attachments/assets/bb01e23a-c5dc-4d3a-ac3c-41fd603bccb5)
+![431059806-bb01e23a-c5dc-4d3a-ac3c-41fd603bccb5](https://github.com/user-attachments/assets/b7951b69-bdcb-4e04-b059-8d73bc2c1f14)
+b5)
 
 ## **5. Configure Device – Set System Date and Time**
 * Configuramos la zona horaria. En nuestro caso, seleccionamos **UTC+1 (España)**.
@@ -52,10 +53,10 @@
   * Establecemos la contraseña
   * Indicamos la VLAN correspondiente
 
-![image](https://github.com/user-attachments/assets/e89f9410-e3ab-4e3a-b647-f968d60a7471)
+![imagen](https://github.com/user-attachments/assets/7814c13d-cb13-4bed-a787-92067d182bac)
 ![image](https://github.com/user-attachments/assets/55e19c44-5324-4b34-a8c1-07d88b15bc47)
 ![image](https://github.com/user-attachments/assets/882378ea-4294-48eb-b479-7a625cd05edd)
-![image](https://github.com/user-attachments/assets/c94e5d55-a897-4d00-90bc-567edcbead1e)
+![imagen](https://github.com/user-attachments/assets/d9eeb071-20fd-44ab-9610-40afd6d99f4e)
 
 ## **11. Enable Captive Portal – Create Your Guest Network**
 * Aquí configuramos una red para invitados con un **portal cautivo**, permitiendo acceso controlado y aislado del resto de la red.
@@ -65,5 +66,5 @@
 ## **12. Summary – Confirm Your Settings**
 * Finalmente, se nos presenta un **resumen** de toda la configuración realizada. Al hacer clic en **Submit**, el sistema aplicará los cambios y reiniciará el punto de acceso si es necesario.
 
-![image](https://github.com/user-attachments/assets/5595a4aa-c7ba-44b7-ac82-d35b6ac2f5bb)
-![image](https://github.com/user-attachments/assets/ee0a77ab-47f0-4909-a871-e4e8a55e878d)
+![imagen](https://github.com/user-attachments/assets/6a7013bd-3db2-4977-bf39-fd309f4ffe7c)
+![imagen](https://github.com/user-attachments/assets/7ccd7bb3-a76f-4fb5-9c63-cc20c4c8fcfb)
