@@ -13,6 +13,7 @@
 - [🖥️ Active Directory](https://github.com/MunchiA/Tartuski/wiki/Active-Directory-(AD))
 - [🔄 Servidor RADIUS](https://github.com/MunchiA/Tartuski/wiki/Radius-Server)
     - [📒 Conexión AP](https://github.com/MunchiA/Tartuski/wiki/Conexi%C3%B3n-AP)
+- [📶 Access point](https://github.com/MunchiA/Tartuski/wiki/Access-point)
 - [📞 Central telefónica](https://github.com/MunchiA/Tartuski/wiki/Central-telef%C3%B3nica)
     - [🔧 Instalación de FreePBX y Asterisk](https://github.com/MunchiA/Tartuski/wiki/Instalaci%C3%B3n-de-FreePBX-y-Asterisk)
     - [🧩 Configuraciones](https://github.com/MunchiA/Tartuski/wiki/Configuraciones)
