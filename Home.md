@@ -16,3 +16,4 @@
 ## ☁️ Cloud
 - 🔹 **[AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)**
 - 🔹 **[Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)**
+- 🔹 **[Web](https://github.com/MunchiA/Tartuski/wiki/Web)**
