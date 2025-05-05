@@ -20,3 +20,5 @@
 - [📟 Web](https://github.com/MunchiA/Tartuski/wiki/Web)
 - [☁️ AWS](https://github.com/MunchiA/Tartuski/wiki/AWS)
 - [🔵 Azure](https://github.com/MunchiA/Tartuski/wiki/Azure)
+    - [🔄 DNS](https://github.com/MunchiA/Tartuski/wiki/DNS)
+    - [⚙️ Terraform](https://github.com/MunchiA/Tartuski/wiki/Terraform)
