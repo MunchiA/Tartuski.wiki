@@ -76,3 +76,4 @@ Se configuró la autenticación mediante RADIUS para mejorar la seguridad en la 
 * Creación de servidor RADIUS en Fortinet.
 * Integración con Active Directory y bases de usuarios.
 * Pruebas de autenticación y ajuste de reglas de acceso.
+![image](https://github.com/user-attachments/assets/01dcea43-154f-4b86-adbe-0e55864df49e)
