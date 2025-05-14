@@ -1,4 +1,10 @@
-📘 Documentación de Instalación de Active Directory
+> [!CAUTION]
+>[Copias de Seguridad](https://github.com/MunchiA/Tartuski/wiki/Copias-de-seguridad-S3-AWS)
+
+> [!TIP]
+>y
+
+# 📘 Documentación de Instalación de Active Directory
 
 1. 🧱 Agregar el rol de servidor de Active Directory
 
