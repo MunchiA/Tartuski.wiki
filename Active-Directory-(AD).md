@@ -2,7 +2,7 @@
 >[Copias de Seguridad](https://github.com/MunchiA/Tartuski/wiki/Copias-de-seguridad-S3-AWS)
 
 > [!TIP]
->y
+>[Perfiles móviles](https://github.com/MunchiA/Tartuski/wiki/Perfiles-m%C3%B3viles)
 
 # 📘 Documentación de Instalación de Active Directory
 
