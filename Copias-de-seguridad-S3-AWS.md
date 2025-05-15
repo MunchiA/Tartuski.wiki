@@ -29,9 +29,50 @@ El script que utilizaremos pide los datos que anteriormente mencionamos, por lo 
 ### Script de copia y subida a S3 (PowerShell)
 
 ```powershell
-Write-Host "Copiando archivos de C:\datos-tartuski..." -ForegroundColor Cyan
+$perfilesPath = "C:\datos-tartuski\Perfiles-Moviles"
 
-# Fecha y nombre de archivo
+# Verificar que existe el directorio base
+if (!(Test-Path $perfilesPath)) {
+    Write-Host "La ruta $perfilesPath no existe." -ForegroundColor Red
+    exit 1
+}
+
+Write-Host "Verificando permisos en carpetas de perfiles..." -ForegroundColor Cyan
+
+# Recorre todas las carpetas de perfil
+Get-ChildItem -Path $perfilesPath -Directory | ForEach-Object {
+    $carpeta = $_.FullName
+    try {
+        $acl = Get-Acl -Path $carpeta
+
+        $adminTienePermiso = $false
+        foreach ($entry in $acl.Access) {
+            if ($entry.IdentityReference -match "Administradores" -and `
+                ($entry.FileSystemRights -band [System.Security.AccessControl.FileSystemRights]::FullControl)) {
+                $adminTienePermiso = $true
+                break
+            }
+        }
+
+        if (-not $adminTienePermiso) {
+            Write-Host "Asignando permisos a: $carpeta"
+            takeown /f "$carpeta" /r /d s | Out-Null
+            icacls "$carpeta" /grant Administradores:F /t | Out-Null
+        } else {
+            Write-Host "Permisos ya presentes en: $carpeta"
+        }
+    }
+    catch {
+        Write-Warning "No se pudo acceder a $carpeta, intentando forzar permisos..."
+        takeown /f "$carpeta" /r /d s | Out-Null
+        icacls "$carpeta" /grant Administradores:F /t | Out-Null
+    }
+}
+
+Write-Host ""
+Write-Host "Comprimiendo carpeta C:\datos-tartuski..." -ForegroundColor Cyan
+
+# Fecha y nombre del archivo de backup
 $fechaHora = Get-Date -Format "yyyyMMdd-HHmmss"
 $archivoBackup = "backup-datos-tartuski-$fechaHora.zip"
 $rutaBackup = "C:\backups\$archivoBackup"
@@ -41,13 +82,25 @@ if (!(Test-Path "C:\backups")) {
     New-Item -ItemType Directory -Path "C:\backups" | Out-Null
 }
 
-# Comprimir carpeta
-Compress-Archive -Path "C:\datos-tartuski\*" -DestinationPath $rutaBackup -Force
+# Comprimir con .NET (mejor que Compress-Archive)
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+try {
+    [System.IO.Compression.ZipFile]::CreateFromDirectory("C:\datos-tartuski", $rutaBackup)
+}
+catch {
+    Write-Host "Error al comprimir los archivos: $_" -ForegroundColor Red
+    exit 1
+}
 
 # Eliminar credenciales anteriores
 $awsCredentialsPath = "$env:USERPROFILE\.aws\credentials"
 if (Test-Path $awsCredentialsPath) {
-    Remove-Item $awsCredentialsPath -Force
+    try {
+        Remove-Item $awsCredentialsPath -Force
+    }
+    catch {
+        Write-Warning "No se pudo eliminar el archivo de credenciales existente."
+    }
 }
 
 # Solicitar credenciales
@@ -71,9 +124,15 @@ if (!(Test-Path $awsDir)) {
 [System.IO.File]::WriteAllText($awsCredentialsPath, $credentialContent, (New-Object System.Text.UTF8Encoding($false)))
 
 # Nombre del bucket
-$bucketName = "NOMBRE-BUKET"
+$bucketName = "NOMBRE DE TU BUCKET"
 $remotePrefix = "backups/$fechaHora"
 $remotePath = "$remotePrefix/$archivoBackup"
+
+# Verificar que AWS CLI está disponible antes de continuar
+if (-not (Get-Command "aws" -ErrorAction SilentlyContinue)) {
+    Write-Host "AWS CLI no está instalada o no está en PATH." -ForegroundColor Red
+    exit 1
+}
 
 # Subida a S3
 Write-Host ""
