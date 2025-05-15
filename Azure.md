@@ -4,7 +4,7 @@
 
 
 > [!important]
-> A través de [Terraform](https://github.com/MunchiA/Tartuski/wiki/Terraform), definiremos y aprovisionaremos una aplicación en Azure Entra id que permita a nuestros usuarios autenticarse de forma segura en nuestra página web.
+> A través de [Terraform](https://github.com/MunchiA/Tartuski/tree/main/Azure-Terraform), definiremos y aprovisionaremos una aplicación en Azure Entra id que permita a nuestros usuarios autenticarse de forma segura en nuestra página web.
 
 # 1. Creación de nuevo inquilino
 Para crear un nuevo inquilino en Azure, iniciaremos sesión en [portal azure](https://portal.azure.com/#home) con un usuario de administrador global, iremos al servicio de Entra ID, seleccionaremos Administrar inquilinos.
