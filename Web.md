@@ -37,3 +37,6 @@ client_id = os.getenv('AZURE_AD_CLIENT_ID')
 tenant_id = os.getenv('AZURE_AD_TENANT_ID')
 client_secret = os.getenv('AZURE_AD_CLIENT_SECRET')
 ```
+
+> [!NOTE]
+> Despliegue de la [página web](https://github.com/MunchiA/TartuskiWeb)
