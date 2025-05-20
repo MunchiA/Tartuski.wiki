@@ -10,6 +10,8 @@ El sitio web está orientado a ofrecer servicios IT, incluyendo:
 
 - Instalación y configuración de redes LAN, incluyendo diseño físico y lógico.
 
+- Servicios en la nube
+
 Este proyecto demuestra la capacidad de integrar servicios web modernos con autenticación corporativa y ofrecer una plataforma centralizada para servicios IT.
 
 A continuación mostraremos algunos funciones que utiliza la página web.
