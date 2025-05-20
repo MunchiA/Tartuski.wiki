@@ -14,6 +14,43 @@ Este proyecto demuestra la capacidad de integrar servicios web modernos con aute
 
 A continuación mostraremos algunos funciones que utiliza la página web.
 
+## Calendario
+
+Se ha implementado un calendario interactivo para la gestión de tareas, soporte técnico y planificación de actividades internas del equipo de IT.
+
+### Eventos
+
+El calendario permite **crear**, **modificar** y **eliminar** eventos. Al crear un evento, puedes especificar:
+
+- **Fecha**: Puede abarcar uno o varios días, según la duración del evento.
+- **Hora y minuto**: Definición precisa de la hora de inicio y finalización.
+- **Título**: Nombre identificativo del evento.
+- **Descripción**: Detalle adicional sobre el evento.
+
+> [!NOTE]
+> Los eventos son personales: cada usuario solo podrá ver y gestionar sus propios eventos.
+
+## Contáctanos - Formulario
+
+La página web cuenta con un formulario de contacto que permite a los usuarios enviar solicitudes de presupuestos o realizar consultas generales.
+
+**Campos del formulario:**
+
+- **Nombre**: Nombre completo del remitente.
+- **Correo electrónico**: Dirección válida para recibir una respuesta.
+- **Asunto**: Breve descripción del motivo del contacto.
+- **Mensaje**: Detalle completo de la solicitud o consulta.
+
+Las respuestas serán enviadas a una cuenta de correo corporativa, accesible por el equipo autorizado de la empresa, para garantizar una atención rápida y personalizada.
+
+El formulario está conectado al backend desarrollado en **Flask**, lo que permite:
+
+- Envío automatizado de correos electrónicos al equipo de soporte.
+- Registro de solicitudes en la base de datos para su posterior seguimiento.
+- Validación de los datos ingresados antes de su envío, asegurando integridad y formato correcto.
+
+## Conexion Azure
+
 ```python
 # Configurar OAuth con Azure AD
 oauth = OAuth(app)
@@ -40,3 +77,5 @@ client_secret = os.getenv('AZURE_AD_CLIENT_SECRET')
 
 > [!NOTE]
 > Despliegue de la [página web](https://github.com/MunchiA/TartuskiWeb)
+
+
