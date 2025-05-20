@@ -75,7 +75,12 @@ tenant_id = os.getenv('AZURE_AD_TENANT_ID')
 client_secret = os.getenv('AZURE_AD_CLIENT_SECRET')
 ```
 
-> [!NOTE]
-> Despliegue de la [página web](https://github.com/MunchiA/TartuskiWeb)
+## Código de la Página Web
+
+Todo el código fuente del proyecto está disponible públicamente en nuestro repositorio de GitHub: **TartuskiWeb**. Allí podrás explorar la estructura del proyecto, su configuración y los componentes que lo conforman.
+
+> [!NOTE]  
+> Puedes acceder al repositorio desde el siguiente enlace:  
+> [Ver repositorio en GitHub](https://github.com/MunchiA/TartuskiWeb)
 
 
