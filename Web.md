@@ -1,4 +1,4 @@
-Hemos desarrollado una página web utilizando Flask como framework backend, desplegada en un servidor con Nginx para la gestión de peticiones web. La autenticación de usuarios se realiza mediante integración con Azure Entra ID, permitiendo el inicio de sesión con cuentas corporativas del Directorio Activo sincronizado.
+Hemos desarrollado una página web utilizando Flask como framework backend, desplegada en un servidor para la gestión de peticiones web. La autenticación de usuarios se realiza mediante integración con Azure Entra ID, permitiendo el inicio de sesión con cuentas corporativas del Directorio Activo sincronizado.
 
 El sitio web está orientado a ofrecer servicios IT, incluyendo:
 
